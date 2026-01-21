@@ -35,7 +35,58 @@ Project ini dirancang untuk menangani:
 
 ```text
 .
-├── scraper_bps.py
+├── scrape_bps.py
 ├── requirements.txt
 ├── README.md
 └── venv/              # (tidak di-commit ke git)
+
+```
+
+## ▶️ Cara Menjalankan (Running)
+
+Ikuti langkah-langkah berikut untuk menjalankan script scraping:
+
+### 1️⃣ Pastikan Python Terpasang
+Cek versi Python:
+
+```text
+python --version
+```
+
+### 1️⃣ Pastikan Python Terpasang
+Di root project:
+
+```text
+python -m venv venv
+```
+
+Aktifkan virtual environment:
+## Windows
+```text
+venv\Scripts\activate
+```
+
+3️⃣ Install Dependency
+
+Setelah venv aktif:
+```text
+pip install -r requirements.txt
+```
+
+4️⃣ Jalankan Script
+
+Masih di dalam virtual environment:
+```text
+python scrape_bps.py
+```
+
+5️⃣ Hasil Output
+
+Setelah proses selesai, file CSV akan otomatis dibuat dengan format:
+hasil_scraping_bps_gorontalo_<timestamp>.csv
+
+File ini berisi kolom:
+- Tanggal Rilis
+- Judul Berita
+- Ringkasan
+- Link
